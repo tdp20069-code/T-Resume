@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.npm-cache/
+.cache/
+release/
+android/app/build/
+android/.gradle/
+ios/App/Pods/
+*.local
+.DS_Store
+T简历-Windows便携版/
+手机安装包/
